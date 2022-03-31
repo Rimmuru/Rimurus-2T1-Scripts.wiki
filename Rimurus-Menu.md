@@ -1,22 +1,22 @@
 Features:
-    custom ui
-    typing indicator
-    vip indicator
-    force remove lobby
-    store any whitelisted vehicle in garage
-    gta4 neons
-    send message as rockstar 
-    spawn personal vehicle
-    spawn any object from every object in game
-    spawn any ped from every ped in game
-    flash mod
-    add wings
-    multiple gun types, fire, water, dust, object
-    spawn random object on players
-    force remove player
-    basic version of ini spawner
-    apply modded colour preset
-    save modded colour
-    create fake money drop
-    create fake rp drop
+    custom ui<br/> 
+    typing indicator<br/> 
+    vip indicator<br/> 
+    force remove lobby<br/> 
+    store any whitelisted vehicle in garage<br/> 
+    gta4 neons<br/> 
+    send message as rockstar <br/> 
+    spawn personal vehicle<br/> 
+    spawn any object from every object in game<br/> 
+    spawn any ped from every ped in game<br/> 
+    flash mod<br/> 
+    add wings<br/> 
+    multiple gun types, fire, water, dust, object<br/> 
+    spawn random object on players<br/> 
+    force remove player<br/> 
+    basic version of ini spawner<br/> 
+    apply modded colour preset<br/> 
+    save modded colour<br/> 
+    create fake money drop<br/> 
+    create fake rp drop<br/> 
     send object follower
