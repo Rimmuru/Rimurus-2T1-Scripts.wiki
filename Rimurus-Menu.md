@@ -1,4 +1,4 @@
-Features:
+Features:<br/> 
     custom ui<br/> 
     typing indicator<br/> 
     vip indicator<br/> 
