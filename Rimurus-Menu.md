@@ -19,4 +19,3 @@ Features:<br/>
     save modded colour<br/> 
     create fake money drop<br/> 
     create fake rp drop<br/> 
-    send object follower
